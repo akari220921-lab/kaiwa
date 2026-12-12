@@ -182,7 +182,7 @@ th{color:var(--mut);font-weight:600}
     </div>
   </div>
 </section>
-<footer>© Duong Osaka · App luyện nói tiếng Nhật. Điểm phát âm dựa trên việc máy nghe ra đúng chữ hay không, chưa phân tích ngữ điệu. Mic hoạt động tốt nhất trên Chrome (Android, máy tính) và Safari (iPhone). Trên điện thoại, bấm "Thêm vào màn hình chính" để dùng như một app.<br><span id="ver">Phiên bản 12/12</span></footer>
+<footer>© Duong Osaka · App luyện nói tiếng Nhật. Điểm phát âm dựa trên việc máy nghe ra đúng chữ hay không, chưa phân tích ngữ điệu. Mic hoạt động tốt nhất trên Chrome (Android, máy tính) và Safari (iPhone). Trên điện thoại, bấm "Thêm vào màn hình chính" để dùng như một app.<br><span id="ver">Phiên bản 12/12-b</span></footer>
 </main>
 
 <div id="reg">
@@ -291,7 +291,7 @@ const SCEN=[
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* ===== CẤU HÌNH: dán link Web App của Google Apps Script vào đây ===== */
-const SHEET_URL="https://script.google.com/macros/s/AKfycby8DJ3ZWudccAdmpMsH7ijRuRMEdbD2izvZiGdp3AB_CRuP3sCSXV1WLMclQfA0Sgo2/exec";
+const SHEET_URL="https://script.google.com/macros/s/AKfycbyd3zOEDZTiO8hRwwGH-iSqDQnds_wQuIi9OlUJkxM6jGA6rKZYdz1pgts1dNmBRZhRnQ/exec";
 /* ==================================================================== */
 const TOTAL=()=>LESSONS.reduce((a,l)=>a+l.items.length,0);
 function sendSheet(action){if(!SHEET_URL||!me)return Promise.resolve(false);
