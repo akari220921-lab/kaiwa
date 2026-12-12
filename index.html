@@ -291,7 +291,7 @@ const SCEN=[
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* ===== CẤU HÌNH: dán link Web App của Google Apps Script vào đây ===== */
-const SHEET_URL="";
+const SHEET_URL="https://script.google.com/macros/s/AKfycby8DJ3ZWudccAdmpMsH7ijRuRMEdbD2izvZiGdp3AB_CRuP3sCSXV1WLMclQfA0Sgo2/exec";
 /* ==================================================================== */
 const TOTAL=()=>LESSONS.reduce((a,l)=>a+l.items.length,0);
 function sendSheet(action){if(!SHEET_URL||!me)return Promise.resolve(false);
