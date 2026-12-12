@@ -182,7 +182,7 @@ th{color:var(--mut);font-weight:600}
     </div>
   </div>
 </section>
-<footer>© Duong Osaka · App luyện nói tiếng Nhật. Điểm phát âm dựa trên việc máy nghe ra đúng chữ hay không, chưa phân tích ngữ điệu. Mic hoạt động tốt nhất trên Chrome (Android, máy tính) và Safari (iPhone). Trên điện thoại, bấm "Thêm vào màn hình chính" để dùng như một app.</footer>
+<footer>© Duong Osaka · App luyện nói tiếng Nhật. Điểm phát âm dựa trên việc máy nghe ra đúng chữ hay không, chưa phân tích ngữ điệu. Mic hoạt động tốt nhất trên Chrome (Android, máy tính) và Safari (iPhone). Trên điện thoại, bấm "Thêm vào màn hình chính" để dùng như một app.<br><span id="ver">Phiên bản 12/12</span></footer>
 </main>
 
 <div id="reg">
@@ -475,11 +475,12 @@ $("regForm").onsubmit=async e=>{e.preventDefault();
  sid=id;me={name,email,zalo,registeredAt:new Date().toISOString()};
  try{localStorage.setItem("kaiwa-me",JSON.stringify(me));localStorage.setItem("kaiwa-sid",sid)}catch(e){}
  loadStore();$("reg").hidden=true;showMe();renderLessons();renderPhrase();
- sendSheet("register");
+ sendSheet("register").then(ok=>{$("stL").textContent=ok?"Đã lưu thông tin của bạn.":"Chưa gửi được thông tin, kiểm tra mạng rồi bấm Sửa thông tin để gửi lại."});
 };
 if(me&&sid){$("reg").hidden=true;showMe()}
 
 
+$("ver").textContent+=SHEET_URL?" · đã kết nối danh sách học viên":" · chưa kết nối danh sách học viên";
 renderLessons();renderPhrase();renderScen();
 if(location.hash==="#nhap-vai")tab(true);
 
