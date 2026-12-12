@@ -16,6 +16,8 @@ File `apps-script.gs` **không** đưa lên web, chỉ dùng ở Bước 1.
 
 Em sẽ dán link vào dòng `const SHEET_URL="";` trong `index.html`. Từ đó mỗi học viên đăng ký sẽ hiện thành một dòng trong trang tính **HocVien**, gồm ngày đăng ký, họ tên, email, Zalo, số câu đã qua, điểm trung bình và lần học gần nhất. Dòng này được cập nhật mỗi khi học viên luyện thêm.
 
+**Khi sửa code Apps Script:** dán code mới, bấm Lưu, rồi vào **Triển khai → Quản lý các bản triển khai → biểu tượng bút chì → Phiên bản: Phiên bản mới → Triển khai**. Nếu không làm bước này, link cũ vẫn chạy code cũ. Kiểm tra bằng cách mở link `.../exec?test=1`: nếu hiện chữ THANH CONG nghĩa là đã ghi được một dòng thử vào tab HocVien.
+
 ## Bước 2: Đưa app lên mạng
 
 Em sẽ làm bước này theo cách chị chọn (GitHub Pages hoặc Netlify). Sau đó chị chỉ cần gửi link cho học viên.
